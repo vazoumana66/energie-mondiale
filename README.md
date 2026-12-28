@@ -1,12 +1,16 @@
 # Énergie mondiale
 
-Consommation d'énergie dans le monde de 1990 à 2022 : sources dominantes, évolution par région et poids des renouvelables. Un rapport et un tableau de bord interactif.
+Analyse de la consommation d'énergie de 1990 à 2022, par source, par région et par pays, avec une application R Shiny.
 
-📄 [Rapport](rapport.pdf) · 💻 [Code de l'application](ui.R)
+📄 [Rapport](rapport.pdf) · 💻 [Application](ui.R) · 🧹 [Nettoyage](scripts/nettoyage.R)
 
-<img src="images/tableau_de_bord.png" width="90%" alt="Vue d'ensemble du tableau de bord">
+![Tableau de bord](images/tableau_de_bord.png)
 
 ## Résultats
+
+**Les renouvelables ont doublé leur part en trente ans, mais les fossiles fournissent encore 83 % de l'énergie.**
+
+<img src="images/part_renouvelables_regions.png" width="85%" alt="Répartition des sources d'énergie par région en 2022">
 
 | Indicateur | 2022 |
 | --- | --- |
@@ -17,14 +21,15 @@ Consommation d'énergie dans le monde de 1990 à 2022 : sources dominantes, évo
 
 L'Asie explique 89 % de la hausse mondiale. L'Amérique du Sud est la région la plus renouvelable (36 %), l'Afrique la plus dépendante des fossiles (91 %).
 
-<img src="images/part_renouvelables_regions.png" width="80%" alt="Répartition des sources d'énergie par région en 2022">
+## L'application
 
-## Démarche
+- **Vue d'ensemble** : consommation, part des fossiles et des renouvelables
+- **Sources d'énergie** : évolution mondiale, principaux pays, mix par région
+- **Régions du monde** : croissance, consommation par habitant et richesse
+- **Renouvelables** : carte mondiale et progression par région
+- **Données** : tableau filtrable de 108 pays
 
-1. Nettoyage des données et séparation des pays et des zones agrégées
-2. Calcul des indicateurs mondiaux et régionaux
-3. Visualisation : sources, régions, richesse et renouvelables
-4. Tableau de bord Shiny filtrable par année et par région
+![Carte des renouvelables](images/carte_renouvelables.png)
 
 ## Recommandations
 
@@ -42,7 +47,7 @@ shiny::runApp()
 
 ## Outils
 
-R · tidyverse · ggplot2 · Plotly · Shiny · LaTeX
+R · tidyverse · ggplot2 · Plotly · Shiny
 
 ## Auteurs
 
